@@ -1,0 +1,52 @@
+{
+  "packageId": "com.calolens.app",
+  "host": "calolens-v6.vercel.app",
+  "name": "CaloLens — AI Nutrition & Food Scanner",
+  "launcherName": "CaloLens",
+  "display": "standalone",
+  "themeColor": "#174936",
+  "themeColorDark": "#101D17",
+  "navigationColor": "#174936",
+  "navigationColorDark": "#101D17",
+  "navigationDividerColor": "#174936",
+  "navigationDividerColorDark": "#101D17",
+  "backgroundColor": "#F4F7F2",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://calolens-v6.vercel.app/icon-512.png",
+  "maskableIconUrl": "https://calolens-v6.vercel.app/icon-512-maskable.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "calolens"
+  },
+  "appVersionName": "1.3.0",
+  "appVersionCode": 13,
+  "shortcuts": [
+    {
+      "name": "Quét ảnh món ăn",
+      "shortName": "Quét AI",
+      "url": "https://calolens-v6.vercel.app/?tab=scan",
+      "chosenIconUrl": "https://calolens-v6.vercel.app/icon-192.png"
+    },
+    {
+      "name": "Xem Thống kê",
+      "shortName": "Thống kê",
+      "url": "https://calolens-v6.vercel.app/?tab=stats",
+      "chosenIconUrl": "https://calolens-v6.vercel.app/icon-192.png"
+    },
+    {
+      "name": "Nhật ký bữa ăn",
+      "shortName": "Nhật ký",
+      "url": "https://calolens-v6.vercel.app/?tab=diary",
+      "chosenIconUrl": "https://calolens-v6.vercel.app/icon-192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://calolens-v6.vercel.app/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 21
+}

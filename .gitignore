@@ -1,0 +1,10 @@
+*.keystore
+*.jks
+*.p12
+*.apk
+*.aab
+.bubblewrap/
+app/
+build/
+.gradle/
+local.properties
